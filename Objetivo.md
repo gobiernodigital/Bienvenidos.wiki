@@ -1,0 +1,1 @@
+Promover el uso de las Tecnologías de la Información y Comunicación (TIC) por parte de las instituciones del Estado, para crear un nuevo modelo de administración pública que permita mejorar cualitativamente la provisión de servicios e información a los ciudadanos, así como aumentar la eficiencia, eficacia y transparencia del sector público, con plena participación ciudadana.
